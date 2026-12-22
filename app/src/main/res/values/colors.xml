@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Palette -->
+    <color name="desktop_base">#FF0B1220</color>
+    <color name="surface_taskbar">#D90E1729</color>
+    <color name="surface_start_menu">#F2121B2E</color>
+    <color name="surface_window_bg">#FF141D30</color>
+    <color name="surface_window_header">#FF1B2740</color>
+    <color name="surface_window_header_inactive">#FF151E32</color>
+    <color name="surface_card">#FF1C2740</color>
+    <color name="surface_input">#FF0F172A</color>
+    <color name="surface_pill">#33FFFFFF</color>
+    <color name="surface_pill_active">#4D38BDF8</color>
+
+    <!-- Borders -->
+    <color name="border_subtle">#26FFFFFF</color>
+    <color name="border_active">#8038BDF8</color>
+    <color name="border_taskbar">#2E94A3B8</color>
+
+    <!-- Accents -->
+    <color name="accent_cyan">#FF38BDF8</color>
+    <color name="accent_blue">#FF3B82F6</color>
+    <color name="accent_indigo">#FF6366F1</color>
+    <color name="accent_emerald">#FF10B981</color>
+    <color name="accent_amber">#FFF59E0B</color>
+    <color name="accent_rose">#FFF43F5E</color>
+    <color name="accent_purple">#FFA855F7</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFF8FAFC</color>
+    <color name="text_secondary">#FFCBD5E1</color>
+    <color name="text_muted">#FF94A3B8</color>
+
+    <!-- Window Control Colors -->
+    <color name="ctrl_close">#FFEF4444</color>
+    <color name="ctrl_max">#FF22C55E</color>
+    <color name="ctrl_min">#FFF59E0B</color>
+
+    <!-- Wallpaper Gradients -->
+    <color name="wp_aurora_start">#FF0B1120</color>
+    <color name="wp_aurora_center">#FF112A4A</color>
+    <color name="wp_aurora_end">#FF1E1B4B</color>
+
+    <color name="wp_ocean_start">#FF042F2E</color>
+    <color name="wp_ocean_center">#FF0C4A6E</color>
+    <color name="wp_ocean_end">#FF0F172A</color>
+
+    <color name="wp_sunset_start">#FF1E1B4B</color>
+    <color name="wp_sunset_center">#FF581C87</color>
+    <color name="wp_sunset_end">#FF7C2D12</color>
+
+    <color name="wp_carbon_start">#FF09090B</color>
+    <color name="wp_carbon_center">#FF18181B</color>
+    <color name="wp_carbon_end">#FF27272A</color>
+
+    <color name="ic_launcher_background">#FF0F172A</color>
+</resources>

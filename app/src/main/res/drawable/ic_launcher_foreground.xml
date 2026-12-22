@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Multi-window stylized desktop icon -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M24,28h36a6,6 0,0 1,6 6v28a6,6 0,0 1,-6 6H24a6,6 0,0 1,-6 -6V34a6,6 0,0 1,6 -6z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M24,28h36a6,6 0,0 1,6 6v5H18v-5a6,6 0,0 1,6 -6z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M48,40h36a6,6 0,0 1,6 6v28a6,6 0,0 1,-6 6H48a6,6 0,0 1,-6 -6V46a6,6 0,0 1,6 -6z" />
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M48,40h36a6,6 0,0 1,6 6v5H42v-5a6,6 0,0 1,6 -6z" />
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M48,41h36a5,5 0,0 1,5 5v32a5,5 0,0 1,-5 5H48a5,5 0,0 1,-5 -5V46a5,5 0,0 1,5 -5z"
+        android:fillAlpha="0.08"
+        android:strokeWidth="2"
+        android:strokeColor="#38BDF8" />
+    <!-- Window dots -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M78,45.5m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M71,45.5m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+</vector>

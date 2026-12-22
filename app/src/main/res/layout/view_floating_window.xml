@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/windowRoot"
+    android:layout_width="320dp"
+    android:layout_height="420dp"
+    android:background="@drawable/bg_window_frame"
+    android:clipChildren="true"
+    android:clipToPadding="true"
+    android:elevation="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Draggable Title Bar -->
+        <LinearLayout
+            android:id="@+id/windowHeader"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_window_header"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="10dp"
+            android:paddingEnd="6dp">
+
+            <ImageView
+                android:id="@+id/windowIcon"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_browser" />
+
+            <TextView
+                android:id="@+id/windowTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="Window"
+                android:textColor="@color/text_primary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <ImageButton
+                android:id="@+id/btnWinMinimize"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@drawable/bg_icon_ripple"
+                android:contentDescription="@string/minimize"
+                android:padding="6dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_minimize" />
+
+            <ImageButton
+                android:id="@+id/btnWinMaximize"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@drawable/bg_icon_ripple"
+                android:contentDescription="@string/maximize"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_maximize" />
+
+            <ImageButton
+                android:id="@+id/btnWinClose"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@drawable/bg_icon_ripple"
+                android:contentDescription="@string/close"
+                android:padding="6dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_close" />
+        </LinearLayout>
+
+        <!-- Window Content Container -->
+        <FrameLayout
+            android:id="@+id/windowContent"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="1dp" />
+    </LinearLayout>
+
+    <!-- Bottom-end Resize Handle (kept explicit on bottom|right for natural drag corner) -->
+    <ImageView
+        android:id="@+id/windowResizeHandle"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:layout_gravity="bottom|right"
+        android:contentDescription="@null"
+        android:padding="4dp"
+        android:src="@drawable/ic_resize_grip" />
+</FrameLayout>
